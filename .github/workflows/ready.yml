@@ -1,0 +1,49 @@
+name: Track READY returns
+on:
+  push:
+    branches: [main]
+    paths: ['TW.json', 'US.json', 'tracking/**', '.github/workflows/ready.yml']
+  schedule:
+    - cron: '37 7 * * 1-5'
+    - cron: '37 22 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ready-ledger
+  cancel-in-progress: false
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test tracking/ledger.test.mjs
+      - name: Register all fresh READY events
+        run: node tracking/run.mjs
+      - name: Update completed daily bars
+        if: github.event_name != 'push'
+        run: |
+          if [ "${{ github.event.schedule }}" = '37 7 * * 1-5' ]; then
+            node tracking/run.mjs TW
+          elif [ "${{ github.event.schedule }}" = '37 22 * * 1-5' ]; then
+            node tracking/run.mjs US
+          else
+            node tracking/run.mjs TW
+            node tracking/run.mjs US
+          fi
+      - name: Save ledger even if one provider request failed
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ready.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record READY transitions and completed daily returns'
+            git push origin HEAD:main
+          fi

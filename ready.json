@@ -1,0 +1,86 @@
+{
+  "TW": {
+    "day": "2026-12-24",
+    "active": [],
+    "events": []
+  },
+  "US": {
+    "day": "2026-12-24",
+    "active": [
+      "CTAS",
+      "FWONK",
+      "IBN",
+      "KNSA"
+    ],
+    "events": [
+      {
+        "id": "US-FWONK-2026-12-24",
+        "market": "US",
+        "symbol": "FWONK",
+        "name": "Liberty Media Corporation - Series C Common Stock",
+        "provider": "FWONK",
+        "signalDate": "2026-12-24",
+        "signalPrice": 112.65,
+        "rs": 80,
+        "pattern": 78,
+        "stop": 106.7,
+        "target": 130.5,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      },
+      {
+        "id": "US-CTAS-2026-12-24",
+        "market": "US",
+        "symbol": "CTAS",
+        "name": "Cintas Corporation - Common Stock",
+        "provider": "CTAS",
+        "signalDate": "2026-12-24",
+        "signalPrice": 228.32,
+        "rs": 81,
+        "pattern": 72,
+        "stop": 216.95,
+        "target": 262.45,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      },
+      {
+        "id": "US-IBN-2026-12-24",
+        "market": "US",
+        "symbol": "IBN",
+        "name": "ICICI Bank Limited Common Stock",
+        "provider": "IBN",
+        "signalDate": "2026-12-24",
+        "signalPrice": 37.1,
+        "rs": 92,
+        "pattern": 80,
+        "stop": 35.525,
+        "target": 41.825,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      },
+      {
+        "id": "US-KNSA-2026-12-24",
+        "market": "US",
+        "symbol": "KNSA",
+        "name": "Kiniksa Pharmaceuticals International, plc - Class A Ordinary Shares",
+        "provider": "KNSA",
+        "signalDate": "2026-12-24",
+        "signalPrice": 105.38,
+        "rs": 97,
+        "pattern": 73,
+        "stop": 96.255,
+        "target": 132.75,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      }
+    ]
+  }
+}
