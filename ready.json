@@ -1,18 +1,34 @@
 {
   "TW": {
-    "day": "2026-12-24",
+    "day": "2026-12-28",
     "active": [],
     "events": []
   },
   "US": {
-    "day": "2026-12-24",
+    "day": "2026-12-28",
     "active": [
+      "AER",
       "CTAS",
-      "FWONK",
-      "IBN",
-      "KNSA"
+      "FWONK"
     ],
     "events": [
+      {
+        "id": "US-AER-2026-12-28",
+        "market": "US",
+        "symbol": "AER",
+        "name": "AerCap Holdings N.V. Ordinary Shares",
+        "provider": "AER",
+        "signalDate": "2026-12-28",
+        "signalPrice": 177.82,
+        "rs": 84,
+        "pattern": 77,
+        "stop": 168.22,
+        "target": 206.62,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      },
       {
         "id": "US-FWONK-2026-12-24",
         "market": "US",
