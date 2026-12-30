@@ -5,13 +5,64 @@
     "events": []
   },
   "US": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "active": [
-      "AER",
-      "CTAS",
-      "FWONK"
+      "AMPL",
+      "APPN",
+      "KNSA"
     ],
     "events": [
+      {
+        "id": "US-KNSA-2026-12-29",
+        "market": "US",
+        "symbol": "KNSA",
+        "name": "Kiniksa Pharmaceuticals International, plc - Class A Ordinary Shares",
+        "provider": "KNSA",
+        "signalDate": "2026-12-29",
+        "signalPrice": 105.5,
+        "rs": 97,
+        "pattern": 72,
+        "stop": 96.55,
+        "target": 132.35,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      },
+      {
+        "id": "US-AMPL-2026-12-29",
+        "market": "US",
+        "symbol": "AMPL",
+        "name": "Amplitude, Inc. - Class A Common Stock",
+        "provider": "AMPL",
+        "signalDate": "2026-12-29",
+        "signalPrice": 19.23,
+        "rs": 98,
+        "pattern": 70,
+        "stop": 17.155,
+        "target": 25.455,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      },
+      {
+        "id": "US-APPN-2026-12-29",
+        "market": "US",
+        "symbol": "APPN",
+        "name": "Appian Corporation - Class A Common Stock",
+        "provider": "APPN",
+        "signalDate": "2026-12-29",
+        "signalPrice": 57.88,
+        "rs": 98,
+        "pattern": 70,
+        "stop": 52.18,
+        "target": 74.98,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      },
       {
         "id": "US-AER-2026-12-28",
         "market": "US",
