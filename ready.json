@@ -24,10 +24,12 @@
         "pattern": 72,
         "stop": 96.55,
         "target": 132.35,
-        "entryDate": null,
-        "entryPrice": null,
+        "entryDate": "2026-12-30",
+        "entryPrice": 105.38999938964844,
         "returns": {},
-        "sessions": 0
+        "sessions": 1,
+        "asOf": "2026-12-30",
+        "current": -1.5846
       },
       {
         "id": "US-AMPL-2026-12-29",
@@ -41,10 +43,12 @@
         "pattern": 70,
         "stop": 17.155,
         "target": 25.455,
-        "entryDate": null,
-        "entryPrice": null,
+        "entryDate": "2026-12-30",
+        "entryPrice": 19.239999771118164,
         "returns": {},
-        "sessions": 0
+        "sessions": 1,
+        "asOf": "2026-12-30",
+        "current": 1.5593
       },
       {
         "id": "US-APPN-2026-12-29",
@@ -58,10 +62,12 @@
         "pattern": 70,
         "stop": 52.18,
         "target": 74.98,
-        "entryDate": null,
-        "entryPrice": null,
+        "entryDate": "2026-12-30",
+        "entryPrice": 57.810001373291016,
         "returns": {},
-        "sessions": 0
+        "sessions": 1,
+        "asOf": "2026-12-30",
+        "current": 1.332
       },
       {
         "id": "US-AER-2026-12-28",
@@ -78,9 +84,9 @@
         "entryDate": "2026-12-29",
         "entryPrice": 177.1699981689453,
         "returns": {},
-        "sessions": 1,
-        "asOf": "2026-12-29",
-        "current": -0.1298
+        "sessions": 2,
+        "asOf": "2026-12-30",
+        "current": 0.2709
       },
       {
         "id": "US-FWONK-2026-12-24",
@@ -96,10 +102,12 @@
         "target": 130.5,
         "entryDate": "2026-12-28",
         "entryPrice": 112.47000122070312,
-        "returns": {},
-        "sessions": 2,
-        "asOf": "2026-12-29",
-        "current": 0.0089
+        "returns": {
+          "3": 0.2578
+        },
+        "sessions": 3,
+        "asOf": "2026-12-30",
+        "current": 0.2578
       },
       {
         "id": "US-CTAS-2026-12-24",
@@ -115,10 +123,12 @@
         "target": 262.45,
         "entryDate": "2026-12-28",
         "entryPrice": 229.1300048828125,
-        "returns": {},
-        "sessions": 2,
-        "asOf": "2026-12-29",
-        "current": 1.174
+        "returns": {
+          "3": -0.0786
+        },
+        "sessions": 3,
+        "asOf": "2026-12-30",
+        "current": -0.0786
       },
       {
         "id": "US-IBN-2026-12-24",
@@ -134,10 +144,12 @@
         "target": 41.825,
         "entryDate": "2026-12-28",
         "entryPrice": 36.90999984741211,
-        "returns": {},
-        "sessions": 2,
-        "asOf": "2026-12-29",
-        "current": 0.7315
+        "returns": {
+          "3": 0
+        },
+        "sessions": 3,
+        "asOf": "2026-12-30",
+        "current": 0
       },
       {
         "id": "US-KNSA-2026-12-24",
@@ -153,10 +165,12 @@
         "target": 132.75,
         "entryDate": "2026-12-28",
         "entryPrice": 105.88999938964844,
-        "returns": {},
-        "sessions": 2,
-        "asOf": "2026-12-29",
-        "current": -0.3683
+        "returns": {
+          "3": -2.0493
+        },
+        "sessions": 3,
+        "asOf": "2026-12-30",
+        "current": -2.0493
       }
     ]
   }
