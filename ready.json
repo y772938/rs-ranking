@@ -1,8 +1,28 @@
 {
   "TW": {
-    "day": "2026-12-30",
-    "active": [],
-    "events": []
+    "day": "2026-12-31",
+    "active": [
+      "9933"
+    ],
+    "events": [
+      {
+        "id": "TW-9933-2026-12-31",
+        "market": "TW",
+        "symbol": "9933",
+        "name": "中鼎",
+        "provider": "9933.TW",
+        "signalDate": "2026-12-31",
+        "signalPrice": 59.5,
+        "rs": 96,
+        "pattern": 84,
+        "stop": 51.725,
+        "target": 82.825,
+        "entryDate": null,
+        "entryPrice": null,
+        "returns": {},
+        "sessions": 0
+      }
+    ]
   },
   "US": {
     "day": "2026-12-30",
