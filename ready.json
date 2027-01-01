@@ -25,11 +25,8 @@
     ]
   },
   "US": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "active": [
-      "CTAS",
-      "FWONK",
-      "HCSG",
       "SIRI"
     ],
     "events": [
