@@ -45,10 +45,12 @@
         "pattern": 73,
         "stop": 217.97,
         "target": 261.87,
-        "entryDate": null,
-        "entryPrice": null,
+        "entryDate": "2026-12-31",
+        "entryPrice": 227.6999969482422,
         "returns": {},
-        "sessions": 0
+        "sessions": 1,
+        "asOf": "2026-12-31",
+        "current": -0.9003
       },
       {
         "id": "US-FWONK-2026-12-30",
@@ -62,10 +64,12 @@
         "pattern": 77,
         "stop": 107.29,
         "target": 129.19,
-        "entryDate": null,
-        "entryPrice": null,
+        "entryDate": "2026-12-31",
+        "entryPrice": 112.47000122070312,
         "returns": {},
-        "sessions": 0
+        "sessions": 1,
+        "asOf": "2026-12-31",
+        "current": 0.2045
       },
       {
         "id": "US-HCSG-2026-12-30",
@@ -79,10 +83,12 @@
         "pattern": 82,
         "stop": 24.74,
         "target": 31.94,
-        "entryDate": null,
-        "entryPrice": null,
+        "entryDate": "2026-12-31",
+        "entryPrice": 26.420000076293945,
         "returns": {},
-        "sessions": 0
+        "sessions": 1,
+        "asOf": "2026-12-31",
+        "current": -1.7033
       },
       {
         "id": "US-SIRI-2026-12-30",
@@ -96,10 +102,12 @@
         "pattern": 72,
         "stop": 31.56,
         "target": 38.16,
-        "entryDate": null,
-        "entryPrice": null,
+        "entryDate": "2026-12-31",
+        "entryPrice": 33.060001373291016,
         "returns": {},
-        "sessions": 0
+        "sessions": 1,
+        "asOf": "2026-12-31",
+        "current": 0.121
       },
       {
         "id": "US-KNSA-2026-12-29",
@@ -116,9 +124,9 @@
         "entryDate": "2026-12-30",
         "entryPrice": 105.38999938964844,
         "returns": {},
-        "sessions": 1,
-        "asOf": "2026-12-30",
-        "current": -1.5846
+        "sessions": 2,
+        "asOf": "2026-12-31",
+        "current": -5.4464
       },
       {
         "id": "US-AMPL-2026-12-29",
@@ -135,9 +143,9 @@
         "entryDate": "2026-12-30",
         "entryPrice": 19.239999771118164,
         "returns": {},
-        "sessions": 1,
-        "asOf": "2026-12-30",
-        "current": 1.5593
+        "sessions": 2,
+        "asOf": "2026-12-31",
+        "current": 1.4033
       },
       {
         "id": "US-APPN-2026-12-29",
@@ -154,9 +162,9 @@
         "entryDate": "2026-12-30",
         "entryPrice": 57.810001373291016,
         "returns": {},
-        "sessions": 1,
-        "asOf": "2026-12-30",
-        "current": 1.332
+        "sessions": 2,
+        "asOf": "2026-12-31",
+        "current": 0.5535
       },
       {
         "id": "US-AER-2026-12-28",
@@ -172,10 +180,12 @@
         "target": 206.62,
         "entryDate": "2026-12-29",
         "entryPrice": 177.1699981689453,
-        "returns": {},
-        "sessions": 2,
-        "asOf": "2026-12-30",
-        "current": 0.2709
+        "returns": {
+          "3": -2.0489
+        },
+        "sessions": 3,
+        "asOf": "2026-12-31",
+        "current": -2.0489
       },
       {
         "id": "US-FWONK-2026-12-24",
@@ -194,9 +204,9 @@
         "returns": {
           "3": 0.2578
         },
-        "sessions": 3,
-        "asOf": "2026-12-30",
-        "current": 0.2578
+        "sessions": 4,
+        "asOf": "2026-12-31",
+        "current": 0.2045
       },
       {
         "id": "US-CTAS-2026-12-24",
@@ -215,9 +225,9 @@
         "returns": {
           "3": -0.0786
         },
-        "sessions": 3,
-        "asOf": "2026-12-30",
-        "current": -0.0786
+        "sessions": 4,
+        "asOf": "2026-12-31",
+        "current": -1.5188
       },
       {
         "id": "US-IBN-2026-12-24",
@@ -236,9 +246,9 @@
         "returns": {
           "3": 0
         },
-        "sessions": 3,
-        "asOf": "2026-12-30",
-        "current": 0
+        "sessions": 4,
+        "asOf": "2026-12-31",
+        "current": 0.1084
       },
       {
         "id": "US-KNSA-2026-12-24",
@@ -257,9 +267,9 @@
         "returns": {
           "3": -2.0493
         },
-        "sessions": 3,
-        "asOf": "2026-12-30",
-        "current": -2.0493
+        "sessions": 4,
+        "asOf": "2026-12-31",
+        "current": -5.8929
       }
     ]
   }
